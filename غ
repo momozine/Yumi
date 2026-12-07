@@ -1,0 +1,14 @@
+yumi-music/
+├── public/
+│   └── icon.png              # شعار التطبيق
+├── src/
+│   ├── App.jsx               # التطبيق: المشغل، المؤثرات، الثيمات، البحث
+│   ├── main.jsx              # نقطة الدخول
+│   └── index.css             # Tailwind + الحركات المخصصة
+├── android/                  # مشروع أندرويد (Capacitor)
+├── screenshots/              # لقطات الشاشة
+├── .env.example
+├── capacitor.config.json
+├── tailwind.config.js
+├── vite.config.js
+└── package.json
